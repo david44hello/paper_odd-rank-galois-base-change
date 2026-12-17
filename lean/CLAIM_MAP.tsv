@@ -1,0 +1,58 @@
+declaration	paper_ref	comparator	status	summary
+GaloisBaseChange.sec2_3_net_twist	§2.3, proof of Lemma 2.1	yes	PROVED	(ab−1−w)/2 + (1−ab)/2 = −w/2 for rationals a, b, w
+GaloisBaseChange.sec3_2_sylow_index_odd	§3.2, (3.1)	yes	PROVED	A Sylow two-subgroup of S_a has odd index (so B has odd degree)
+GaloisBaseChange.sec3_2_sylow_core_trivial	§3.2, (3.1)	yes	PROVED	For a ≥ 5 a Sylow two-subgroup of S_a has trivial normal core (so K is the normal closure of B)
+GaloisBaseChange.sec3_2_solvable_over_B	§3.2, after (3.1)	yes	PROVED	Every group that embeds into a Sylow two-subgroup of S_a is solvable (Gal(XK/X) for X ⊇ B)
+GaloisBaseChange.sec3_3_normal_subgroups_perm	§3.3, proof of Lemma 3.2	yes	PROVED	For at least five letters the normal subgroups of the symmetric group are 1, the alternating group and the whole group
+GaloisBaseChange.lemma_3_2_group_form	Lemma 3.2	yes	PROVED	Lemma 3.2 in Galois-group form: for f: G → S_a onto (a ≥ 5), g: G → Q with |Q| < |A_a|, and a normal A with f(A) ⊆ A_a, the images under g of A ∩ ker f and of A coincide; the statement for fields is lemma_3_2_fields
+GaloisBaseChange.lemma_3_2_fields	Lemma 3.2	yes	PROVED	Lemma 3.2 for fields: for finite Galois K, M, R over ℚ in one field, Gal(K/ℚ) ≅ S_a with a ≥ 5, the sign field of K inside M and [R:ℚ] < |A_a|, R ∩ MK = R ∩ M (the image on R is unchanged)
+GaloisBaseChange.sec4_1_legendre_invariants	§4.1	yes	PROVED	For y² = x(x−1)(x−λ): Δ = 16λ²(1−λ)² and c₄ = 16(λ²−λ+1), over any commutative ring
+GaloisBaseChange.sec4_1_valuation_one	§4.1	yes	PROVED	At an odd prime q with v_q(λ) = 1: v_q(Δ) = 2 and q does not divide c₄
+GaloisBaseChange.sec4_1_node_tangents_rational	§4.1	yes	PROVED	For a prime q ≡ 1 mod 4, y² + x² factors into two lines over F_q (the node has rational tangents)
+GaloisBaseChange.sec4_1_trace_zero_at_s	§4.1	yes	PROVED	For a prime s ≡ 3 mod 4 and λ ≡ −1 mod s, the quadratic-character sum of x(x−1)(x−λ) over F_s is 0 (trace zero)
+GaloisBaseChange.sec4_1_no_invariant_line	§4.1	yes	PROVED	A 2×2 matrix over F_ℓ with characteristic polynomial X² + s has no eigenvector when −s is a nonsquare mod ℓ
+GaloisBaseChange.sec4_1_choice_of_s	§4.1	yes	PROVED	For a finite set of odd primes there are arbitrarily large primes s ≡ 3 mod 4 with −s a nonsquare modulo each of them
+GaloisBaseChange.sec4_1_choice_of_lambda	§4.1	yes	PROVED	For distinct primes q, r, s there is an integer λ with v_q(λ) = v_r(λ) = 1 and λ ≡ −1 mod s
+GaloisBaseChange.lemma_4_1_commutator_upper	Lemma 4.1	yes	PROVED	[u(x), diag(1,−1)] = u(2x) for the upper elementary matrix, over any commutative ring
+GaloisBaseChange.lemma_4_1_commutator_lower	Lemma 4.1	yes	PROVED	The same identity for the lower elementary matrix
+GaloisBaseChange.lemma_4_1_root_groups	Lemma 4.1	yes	PROVED	For odd ℓ every upper and lower elementary matrix over F_ℓ is such a commutator
+GaloisBaseChange.lemma_4_1_residual_image	Lemma 4.1	yes	PROVED	Group deduction of Lemma 4.1: if ρ(G) contains SL₂(F) (char F ≠ 2), ρ(c) = diag(1,−1) and H contains every commutator g c g⁻¹ c⁻¹, then ρ(H) contains SL₂(F); these three facts are hypotheses
+GaloisBaseChange.sec4_2_pairing_numerics	§4.2, (4.1)	yes	PROVED	For even n ≥ 2 and a prime q > 2(n+1): n−1 is odd and q does not divide (n−1)!
+GaloisBaseChange.lemma_4_2_distinct_weights	proof of Lemma 4.2	yes	PROVED	For a prime q > 2n the weights 2i−(n−1), 0 ≤ i < n, are distinct mod q
+GaloisBaseChange.lemma_4_2_steps_units	proof of Lemma 4.2	yes	PROVED	For a prime q > 2n the integers 1, …, n are units mod q
+GaloisBaseChange.lemma_4_2_interpolation	proof of Lemma 4.2	yes	PROVED	For a prime q, a polynomial of degree < q over a field containing F_q is determined by its values at the points of F_q
+GaloisBaseChange.sec5_1_values_distinct	§5.1	yes	PROVED	In a group, x ≠ 1 with x^t = 1 for odd t gives x² ≠ x⁻²
+GaloisBaseChange.lemma_6_1_exponent_bound	Lemma 6.1	yes	PROVED	e = Σ_{j<f} h_j p^j with 0 ≤ h_j ≤ C satisfies (p−1)e ≤ C(p^f−1)
+GaloisBaseChange.lemma_6_1_digits_distinct	Lemma 6.1	yes	PROVED	Digit vectors with entries ≤ C < p give distinct integers
+GaloisBaseChange.lemma_6_1_ratio_order	Lemma 6.1	yes	PROVED	For 1 ≤ C < p−1 and two distinct digit vectors of the same length f with entries in [0, C], C times the additive order of e−e′ modulo p^f−1 is at least p−1
+GaloisBaseChange.sec6_2_order_after_restriction	§6.2, step 1	yes	PROVED	orderOf g ≤ e · orderOf(g^e) for e > 0
+GaloisBaseChange.sec6_2_order_exceeds_rank	§6.2, step 1	yes	PROVED	From p−1 ≤ C·o, o ≤ e·o′ and nCe < p−1: p−1 ≤ C·e·o′ and n < o′
+GaloisBaseChange.sec6_2_test_consequences	(1.1), §6.2–6.3	yes	PROVED	gcd(e, 2·n!) = 1 gives e odd and e prime to every d with 1 ≤ d ≤ n
+GaloisBaseChange.sec6_3_twist_trivial	§6.3	yes	PROVED	In a group, χ^e = χ^d = 1 with gcd(e,d) = 1 gives χ = 1
+GaloisBaseChange.sec7_1_trace_abs_one	§7.1	yes	PROVED	For natural numbers a, b with a+b odd and |a−b| ≤ 1: |a−b| = 1 (eigenvalue counts of an involution)
+GaloisBaseChange.sec7_1_multiplicity_one	§7.1	yes	PROVED	If a natural number m divides an integer t = ±1 then m = 1
+GaloisBaseChange.sec7_1_constituent_dims_odd	§7.1	yes	PROVED	n = r·d with n odd gives d odd
+GaloisBaseChange.sec7_1_middle_weight	§7.1	yes	PROVED	A finite set of integers of odd size, symmetric under x ↦ w−x, contains an x with 2x = w
+GaloisBaseChange.sec7_1_single_constituent	§7.1	yes	PROVED	Pairwise disjoint finite sets of integers, each of odd size and symmetric under x ↦ w−x, number at most one
+GaloisBaseChange.sec7_1_block_cycle_eigenvalues	§7.1	yes	PROVED	If T D = ζ D T with D injective and ζ a primitive a-th root of unity, a nonzero eigenvalue μ of T has a partner eigenvalue ν with ν/μ of exact order a; the block-scaling construction of D is not formalized
+GaloisBaseChange.sec7_1_no_quadratic_self_twist	§7.1	yes	PROVED	In a group, χ² = 1 and χ^n = 1 with n odd give χ = 1
+GaloisBaseChange.sec7_2_involution_iff_even	§7.2	yes	PROVED	In a finite cyclic group a subgroup contains the element of order two iff its order is even
+GaloisBaseChange.sec7_2_two_part_degree	§7.2	yes	PROVED	For a finite set P of odd primes, 2^|P| divides Π_{p∈P} 2^{v₂(p−1)}
+GaloisBaseChange.sec7_2_part2_degree_argument	§7.2, part 2	yes	PROVED	2^{b+1} | d_C | d_ZE | d_X contradicts 2^{b+1} ∤ d_X
+GaloisBaseChange.sec7_2_solvable_embedding	§7.2 and §6.3	yes	PROVED	A group embedding into H × S with H a finite 2-group and S solvable is solvable
+GaloisBaseChange.sec8_2_hyperbolic_pairing	§8.2	yes	PROVED	The pairing ((x,f),(y,g)) ↦ g(x) + (−1)^m f(y) on W ⊕ W^∨ has symmetry (−1)^m and is nondegenerate
+GaloisBaseChange.sec8_2_rank_bound	§8.2	yes	PROVED	A finite set of natural numbers in [0, m] has at most m+1 elements
+GaloisBaseChange.sec8_2_trace_bound	§8.2	yes	PROVED	n ≤ m₀+1 complex numbers of absolute value q^{m/2} (m ≤ m₀, q ≥ 1) sum to at most (m₀+1)q^{m₀/2} in absolute value
+GaloisBaseChange.sec8_2_exterior_square_labels	§8.2	yes	PROVED	For a<b<c<d with a+d = b+c = w the six pairwise sums are a+b, a+c, w, w, b+d, c+d, and a+b < a+c < w < b+d < c+d
+GaloisBaseChange.sec8_2_sym_power_weights_distinct	§8.2	yes	PROVED	For a ≠ b the weights i·a + (k−i)·b, 0 ≤ i ≤ k, are distinct
+GaloisBaseChange.sec9_2_unipotent_finite_order	§9.2	yes	PROVED	In a ring, x^N = 1 with N invertible and (x−1)^r = 0 give x = 1
+GaloisBaseChange.sec9_2_iterated_commutator	§9.2	yes	PROVED	For a normal subgroup V and a subnormal chain G = H₀ ⊵ … ⊵ H_r ∋ x, the i-fold commutator of x with v ∈ V lies in V ∩ H_i for every i ≤ r
+GaloisBaseChange.sec9_3_sylow_has_odd_perm	§9.3	yes	PROVED	For N ≥ 2 every Sylow two-subgroup of S_N contains an odd permutation
+GaloisBaseChange.sec9_3_alternating_mul_sylow	§9.3	yes	PROVED	For N ≥ 2 every permutation is a product a·h with a in A_N and h in a given Sylow two-subgroup
+GaloisBaseChange.sec10_2_block_cycle_sign	§10.2	yes	PROVED	The permutation cycling f blocks of size d has sign (−1)^{d(f−1)}
+GaloisBaseChange.sec10_2_sign_identity	§10.2	yes	PROVED	(−1)^{d(f−1)}·(−1)^{df} = (−1)^d for f ≥ 1
+GaloisBaseChange.sec10_3_density_bound	§10.3	yes	PROVED	For nonnegative weights summing to 1, |x_i| ≤ n and Σ w|x|² = M, 0 ≤ t < n: the weight of {|x| > t} is at least (M−t²)/(n²−t²)
+GaloisBaseChange.sec10_3_lower_density	§10.3	yes	PROVED	Lower density of the tail {|x| > t}: bounds P_X ≥ (M_X−t²)/(n²−t²), P_X ≤ 1 and M_X → 1 give liminf P_X ≥ (1−t²)/(n²−t²) for n ≥ 1 > t ≥ 0
+GaloisBaseChange.sec10_3_sign_density_bound	§10.3	yes	PROVED	For nonnegative weights, n > 0, real |x_i| ≤ n, first moment M₁ and second moment M₂: the weights of {x > 0} and of {x < 0} are each at least (M₂ − n|M₁|)/(2n²)
+GaloisBaseChange.corJ_symChar_sine	§10.4, Corollary J	yes	PROVED	C_m(2cos θ)·sin θ = sin((m+1)θ), with C_m(t) = U_m(t/2)
+GaloisBaseChange.corJ_semicircle_orthonormal	§10.4, Corollary J	yes	PROVED	∫_{−2}^{2} C_m C_k √(4−t²)/(2π) dt = 1 if m = k, else 0
